@@ -31,14 +31,14 @@ The task is to match orders, drivers and trucks using a few simple rules:
 5. The driver must be able to drive that type of truck
 
 # A Solution
--> DMN diagram 
+## DMN diagram 
 ![image](https://github.com/user-attachments/assets/c6c0c451-521a-434a-8e24-5a887991d959)
 
--> expression for matching 
+## Expression for matching 
 
 ![image](https://github.com/user-attachments/assets/50463816-2af0-4f9e-abdb-845fc670234a)
 
--> expression for data
+## Expressions for data
 
 ![image](https://github.com/user-attachments/assets/cbc667cd-f934-41ae-851a-e26bf4782ac9)
 
@@ -46,3 +46,6 @@ The task is to match orders, drivers and trucks using a few simple rules:
 
 ![image](https://github.com/user-attachments/assets/01506f55-1028-44d5-9bcc-efc3b02a3324)
 
+# The Results
+Would look something like this
+![image](https://github.com/user-attachments/assets/8df1dbb3-c4ae-4baf-bf9f-dfbda9ed8409)
