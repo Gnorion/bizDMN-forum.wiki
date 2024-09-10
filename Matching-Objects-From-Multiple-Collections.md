@@ -49,3 +49,8 @@ The task is to match orders, drivers and trucks using a few simple rules:
 # The Results
 Would look something like this
 ![image](https://github.com/user-attachments/assets/8df1dbb3-c4ae-4baf-bf9f-dfbda9ed8409)
+
+The full output would look like this
+
+![image](https://github.com/user-attachments/assets/d1a66f5c-3799-467d-a72b-f6ca23324502)
+
