@@ -70,3 +70,6 @@ or this
 by adding to the expression
 
 ![image](https://github.com/user-attachments/assets/b77e8f2c-3c67-4c21-ab03-38810b1f14ee)
+
+# Adding self-test capabilities 
+Currently there is no decision table in the model. But we can use one to provide rules for checking if the results are correct (for the internally created data)
