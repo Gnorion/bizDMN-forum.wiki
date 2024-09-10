@@ -29,7 +29,7 @@ This part of the expression filters the collection of persons into two groups: m
 
 ![image](https://github.com/user-attachments/assets/531331e4-8c60-442e-8fad-19876852eb0b)
 
-Then we can apply our "rules" for determining if we have a compatible match"
+Then we can apply our "rules" for determining if we have a compatible match:
 
 ![image](https://github.com/user-attachments/assets/813af33e-c45e-46bc-9f76-63dd7d17c29b)
 
