@@ -27,6 +27,7 @@ The task is to match orders, drivers and trucks using a few simple rules:
 1. Order not yet scheduled
 2. Driver available and approved
 3. Truck available and licensed 
+
 Additionally the type of truck must be suitable for the order and the driver must be able to drive that type of truck.
 
 # A Solution
