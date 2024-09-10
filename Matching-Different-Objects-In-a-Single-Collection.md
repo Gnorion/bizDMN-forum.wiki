@@ -49,7 +49,7 @@ Where the null entry is for the only other male-female (Dick and Jane) pair (but
 
 ![image](https://github.com/user-attachments/assets/f0aac956-fd33-4eb2-abf4-362413973a3f)
 
-Note that when you supply the data as an external input in the decision context it will need to look like this
+Note that when you supply the data as an external input in the decision context it will need to look like this (in json format)
 
 ![image](https://github.com/user-attachments/assets/63a8233f-68ca-4efd-a744-44dc115e291c)
 
@@ -60,7 +60,7 @@ So how can we add explanations to the model?
 
 We can do it by adding extra fields to the output objects.
 
-Instead of just outputting the matched data we can add things like this
+Instead of just outputting the matched data we can add things like this:
 ![image](https://github.com/user-attachments/assets/4aa22011-521a-4334-9bf3-0b96e358011d)
 
 or this
