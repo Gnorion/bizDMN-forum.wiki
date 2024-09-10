@@ -61,7 +61,7 @@ So how can we add explanations to the model?
 We can do it by adding extra fields to the output objects.
 
 Instead of just outputting the matched data we can add things like this
-![image](https://github.com/user-attachments/assets/bc186881-0bb1-4520-a0c1-28b9f988a3aa)
+![image](https://github.com/user-attachments/assets/4aa22011-521a-4334-9bf3-0b96e358011d)
 
 or this
 
@@ -73,3 +73,12 @@ by adding to the expression
 
 # Adding self-test capabilities 
 Currently there is no decision table in the model. But we can use one to provide rules for checking if the results are correct (for the internally created data)
+
+For example
+
+![image](https://github.com/user-attachments/assets/200b7f12-d1ee-48da-9fe5-d138bea5d589)
+
+by using expressions in the conditions like this
+
+![image](https://github.com/user-attachments/assets/5134f0c4-cf82-48b7-befa-7e48a7d05a33)
+![image](https://github.com/user-attachments/assets/a0a29912-9fc5-4b8c-aa6c-a98d0ee01a35)
