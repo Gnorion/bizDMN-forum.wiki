@@ -82,3 +82,7 @@ by using expressions in the conditions like this
 
 ![image](https://github.com/user-attachments/assets/5134f0c4-cf82-48b7-befa-7e48a7d05a33)
 ![image](https://github.com/user-attachments/assets/a0a29912-9fc5-4b8c-aa6c-a98d0ee01a35)
+
+The final model might look like this:
+
+![image](https://github.com/user-attachments/assets/3d5b1e46-1f23-4c3c-ade0-64be932e90f8)
