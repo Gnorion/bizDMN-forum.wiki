@@ -4,16 +4,44 @@ Suppose you want to match up a number of objects from multiple collections.
 For example you may have data about orders that need to be delivered along with information about drivers and trucks.
 
 Orders:
+name|scheduled|type
+-|-|-
+order 1|false|cisterno
+order 2|false|flatbed
+order 3|false|cisterno
+
 Drivers:
+name|status|approved|type
+-|-|-|-
+tom|available|true|cisterno
+dick|available|true|flatbed
+
 Trucks:
+name|status|licensed|type
+-|-|-|-
+truck 1|available|true|cisterno
+truck2|available|true|flatbed
+
 
 The task is to match orders, drivers and trucks using a few simple rules:
-1. Order not yet assigned 
+1. Order not yet scheduled
 2. Driver available and approved
 3. Truck available and licensed 
 Additionally the type of truck must be suitable for the order and the driver must be able to drive that type of truck.
 
 # A Solution
--> DMN diagram
+-> DMN diagram 
+![image](https://github.com/user-attachments/assets/c6c0c451-521a-434a-8e24-5a887991d959)
+
 -> expression for matching 
+
+![image](https://github.com/user-attachments/assets/50463816-2af0-4f9e-abdb-845fc670234a)
+
 -> expression for data
+
+![image](https://github.com/user-attachments/assets/cbc667cd-f934-41ae-851a-e26bf4782ac9)
+
+![image](https://github.com/user-attachments/assets/c57a772f-9365-416a-8512-59875b0c6c4f)
+
+![image](https://github.com/user-attachments/assets/01506f55-1028-44d5-9bcc-efc3b02a3324)
+
