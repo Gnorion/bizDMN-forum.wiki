@@ -1,7 +1,11 @@
 # The Problem
 You have a collection of people such as these:
+Name|Gender|Age
+-|-|-
+Jane|female|27
+Dick|male|22 
+Harry|male|35 
 
-![image](https://github.com/user-attachments/assets/0c2c4a45-1e5f-4f76-8d96-29a7829e3342)
 
 And you want to match them up (eHarmony style). i.e. males with females such that the age difference is no more than 5 years.
 
@@ -39,9 +43,30 @@ otherwise we just output null
 
 ![image](https://github.com/user-attachments/assets/9edea84e-eda0-465b-b0cf-8a5de10041da)
 
-Where the null entry is for the only other male-female pair (but the age difference is too much)
+Where the null entry is for the only other male-female (Dick and Jane) pair (but the age difference is too much)
 
 # How is the data created in an expression
 
-![image](https://github.com/user-attachments/assets/df87b6d3-2e0d-4bb6-9328-5ecd44bdad15)
+![image](https://github.com/user-attachments/assets/f0aac956-fd33-4eb2-abf4-362413973a3f)
 
+Note that when you supply the data as an external input in the decision context it will need to look like this
+
+![image](https://github.com/user-attachments/assets/63a8233f-68ca-4efd-a744-44dc115e291c)
+
+# How can we improve this model
+Although the model above produces the correct result it gives no explanation of why. And in many business decisions the explanation is just as important as the result.
+
+So how can we add explanations to the model?
+
+We can do it by adding extra fields to the output objects.
+
+Instead of just outputting the matched data we can add things like this
+![image](https://github.com/user-attachments/assets/bc186881-0bb1-4520-a0c1-28b9f988a3aa)
+
+or this
+
+![image](https://github.com/user-attachments/assets/32f2f413-7c90-4bd6-9f6e-4fa0456450a3)
+
+by adding to the expression
+
+![image](https://github.com/user-attachments/assets/b77e8f2c-3c67-4c21-ab03-38810b1f14ee)
