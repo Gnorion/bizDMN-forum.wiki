@@ -50,7 +50,7 @@ The task is to match orders, drivers and trucks using a few simple rules:
 Would look something like this
 ![image](https://github.com/user-attachments/assets/8df1dbb3-c4ae-4baf-bf9f-dfbda9ed8409)
 
-The full output would look like this
+The full output would look like this. Since there are 3 orders, 2 drivers and 2 trucks there will be 3x2x2=12 results
 
 ![image](https://github.com/user-attachments/assets/d1a66f5c-3799-467d-a72b-f6ca23324502)
 
