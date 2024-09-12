@@ -43,7 +43,8 @@ In addition to getting the correct results from your rules (or expressions) it o
 
 To do this you can add additional information in the results returned from your expressions (or tables)
 
-For example:
-![image](https://github.com/user-attachments/assets/ccb94d13-5404-4397-a9a2-e979342760c0)
+For example in this component:
 
 ![image](https://github.com/user-attachments/assets/814857c9-9f81-4145-9b0f-de9a5afe2e08)
+
+![image](https://github.com/user-attachments/assets/ccb94d13-5404-4397-a9a2-e979342760c0)
