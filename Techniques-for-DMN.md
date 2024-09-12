@@ -48,3 +48,5 @@ For example in this component:
 ![image](https://github.com/user-attachments/assets/814857c9-9f81-4145-9b0f-de9a5afe2e08)
 
 ![image](https://github.com/user-attachments/assets/ccb94d13-5404-4397-a9a2-e979342760c0)
+
+would produce outputs like this
