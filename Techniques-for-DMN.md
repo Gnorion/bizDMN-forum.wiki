@@ -6,6 +6,8 @@
 * Add explanations to results
 
 ## Comments
+It can be helpful to add comments explaining what is going on in each box on your diagram otherwise you have to open every box to look at the expression or table. And expressions can be rather difficult to follow especially if deeply nested. So a plain English explanation is a good idea.
+I fact before you try to write the expressions its a good idea to write the English first so you have a clear understanding of what the expression is going to do.
 ## Internal Data
 You can make your decision self contains (for testing purposes) by adding expressions that return test data.
 By including it directly in the model the person doing the testing does not need to guess what the structure of the data is.
