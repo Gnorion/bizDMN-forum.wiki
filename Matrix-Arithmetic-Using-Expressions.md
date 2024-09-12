@@ -18,3 +18,8 @@ for row in 1..count(M1)                        // for each row in M1
     return for col in 1..count(M1[1])          // for each column in M1
         return  M1[col][row]                   // switch row and column
 ```
+### Example
+M1=![image](https://github.com/user-attachments/assets/039c2a5a-91e0-4fab-8093-031ee9a70ec0)
+M1T=![image](https://github.com/user-attachments/assets/7a5501dc-07f6-4b05-b7ee-2a4a54f97973)
+
+
