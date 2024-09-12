@@ -1,1 +1,4 @@
-How to use the FEEL Playground
+[FEEL Playground](https://nikku.github.io/feel-playground)
+
+![image](https://github.com/user-attachments/assets/508c3db1-55f4-45c3-adcb-69f193cf3642)
+
