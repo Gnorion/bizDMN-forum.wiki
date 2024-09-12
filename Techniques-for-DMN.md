@@ -50,3 +50,7 @@ For example in this component:
 ![image](https://github.com/user-attachments/assets/ccb94d13-5404-4397-a9a2-e979342760c0)
 
 would produce outputs like this
+
+![image](https://github.com/user-attachments/assets/4aa22011-521a-4334-9bf3-0b96e358011d)
+
+![image](https://github.com/user-attachments/assets/32f2f413-7c90-4bd6-9f6e-4fa0456450a3)
