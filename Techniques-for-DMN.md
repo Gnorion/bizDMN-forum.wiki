@@ -1,0 +1,27 @@
+## Some Techniques to Improve Your DMN Models
+* Add lots of comments
+* Add copyable test cases (in json format)
+* Add internally defined test cases
+* Add self test mechanisms
+* Add explanations to results
+
+## Comments
+## Internal Data
+You can make your decision self contains (for testing purposes) by adding expressions that return test data.
+By including it directly in the model the person doing the testing does not need to guess what the structure of the data is.
+
+![image](https://github.com/user-attachments/assets/595cddcd-e40f-4b5d-a2b7-40f00285c6a2)
+
+Note that when defined internally it is not pure json. The property names are NOT in quotes and the data value is assigned to the output variable named at the bottom of the expression box.
+
+![image](https://github.com/user-attachments/assets/9fd69a33-ecb5-4e18-9a50-8fc015b31073)
+## Test Cases (json format)
+If you want to execute the decision with data other than the build in test cases then you will need to supply a context for the execution.
+
+That needs to be in pure json. for example
+
+![image](https://github.com/user-attachments/assets/6c63bf40-72c1-42e9-8a6c-eba0a6b678b4)
+Where the property names ARE in quotes
+
+## Self Test
+## Explanations
