@@ -3,7 +3,7 @@ This is intended as a place to share modeling techniques related to DMN
 
 * [How to Create self Contained Decisions](https://github.com/Gnorion/DMN-forum/wiki/How-to-Create-self-Contained-Decisions)
 * [How to Create Test Cases Using FEEL Expressions](https://github.com/Gnorion/DMN-forum/wiki/How-to-Create-Test-Cases-Using-FEEL-Expressions)
-* [How to Define Functions in the FEEL Playground](https://github.com/Gnorion/DMN-forum/wiki/How-to-Define-Functions-in-the-FEEL-Playground)
+* [How to Create User Defined Functions Using DMN Expressions](https://github.com/Gnorion/DMN-forum/wiki/How-to-Create-User-Defined-Functions-Using-DMN-Expressions)
 * [How to use the FEEL Playground](https://github.com/Gnorion/DMN-forum/wiki/How-to-use-the-FEEL-Playground)
 * [Matching Different Objects In a Single Collection](https://github.com/Gnorion/DMN-forum/wiki/Matching-Different-Objects-In-a-Single-Collection)
 * [Matching Objects From Multiple Collections](https://github.com/Gnorion/DMN-forum/wiki/Matching-Objects-From-Multiple-Collections)
