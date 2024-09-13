@@ -2,8 +2,8 @@ DMN and more importantly the FEEL language allow to define and invoke [curried](
 
 This allows us to write in FEEL something like:
 ```
-{ add : function(a) function(b) a + b,    // define a function named "add" comprising two parts
-  result : add(1)(2)                      // invoke the function "add" with a=1,b=2 to produce 3
+{ add    : function(a) function(b) a + b,    // define a function named "add" comprising two parts
+  result : add(1)(2)                         // invoke the function "add" with a=1,b=2 to produce 3
 }
 ```
 where:
