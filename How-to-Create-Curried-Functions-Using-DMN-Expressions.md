@@ -8,11 +8,11 @@ This allows us to write in FEEL something like:
 ```
 where:
 
-* We defined a feel context with 2 entries:
+* We defined a feel context with 2 entries comprising the function definition and the function invocation:
 * The first entry is a function named “f”
 * It defines a curried function: a function of one parameter “a”
-* Once f is invoked, it will return a function of one parameter “b” once
-* When invoked it will return the sum of a+b
+* Once f is invoked, it will return a function of one parameter “b”
+* When that function is invoked it will return the sum of a+b
 * The entry named “r” invokes the curried function with a=1 and b=2.
 
 ![image](https://github.com/user-attachments/assets/65bd5938-a63c-4231-b911-52d196301a29)
