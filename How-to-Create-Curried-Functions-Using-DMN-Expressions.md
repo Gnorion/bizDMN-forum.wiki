@@ -2,13 +2,18 @@ DMN and more importantly the FEEL language allow to define and invoke [curried](
 
 This allows us to write in FEEL something like:
 ```
-{ f : function(a) function(b) a + b, r : f(1)(2) }
+{ f : function(a) function(b) a + b, // define the function
+  r : f(1)(2)                        // invoke the function
+}
 ```
 where:
 
-we defined a feel:context with 2 entries
-the first entry is named “f” and defines a curried function: a function of one parameter “a” that, once invoked, will return a function of one parameter “b” that, once invoked, will return the sum of a+b
-the latter entry named “r” which invokes the curried function with a=1 and b=2.
+* We defined a feel context with 2 entries:
+* The first entry is a function named “f”
+* It defines a curried function: a function of one parameter “a”
+* Once f is invoked, it will return a function of one parameter “b” once
+* When invoked it will return the sum of a+b
+* The entry named “r” invokes the curried function with a=1 and b=2.
 
 ![image](https://github.com/user-attachments/assets/65bd5938-a63c-4231-b911-52d196301a29)
 
