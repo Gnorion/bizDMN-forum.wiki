@@ -11,4 +11,4 @@ This is intended as a place to share modeling techniques related to DMN
 * [Matrix Multiplication Example using FEEL Expressions](https://github.com/Gnorion/DMN-forum/wiki/Matrix-Multiplication-Example-using-FEEL-Expressions)
 * [Processing Collections using DMN FEEL Expressions](https://github.com/Gnorion/DMN-forum/wiki/Processing-Collections-using-DMN-FEEL-Expressions)
 * [Techniques for DMN](https://github.com/Gnorion/DMN-forum/wiki/Techniques-for-DMN)
-* [Vector Arithmetic Using Expressions](https://github.com/Gnorion/DMN-forum/wiki/Vector-Arithmetic-Using-Expressions)
+* [[Vector Arithmetic Using DMN Expressions]]
