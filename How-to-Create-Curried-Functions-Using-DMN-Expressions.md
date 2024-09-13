@@ -24,33 +24,19 @@ where:
 { 
  add    : function(a) function(b) a + b,       // define a function named "add"
  result : add(1)(2)                            // invoke the function "add" with both arguments to give value to result
-}
+}.result                                       // only return the value of the property named "result"
 ```
-### Result
-```
-{
-  "add": {    "parameterNames": [  "a"  ]  },
-  "result": 3
-}
-```
+result=3
 
 ## Curry Partial
 ```
 { 
  add  : function(a) function(b) a + b,  // function definition
  add1 : add(1),                         // invoke partial function "add" with arg 1 and name it add1 (its now a function you can invoke)
- r2: add1(2)                            // invoke partial function named "add1" to give value to r2
-}
+ result: add1(2)                        // invoke partial function named "add1" to give value to result
+}.result                                // just return the value of the property named "result"
 ```
-### Result
-```
-{
-  "add":  {    "parameterNames": [      "a"    ]  },
-  "add1": {    "parameterNames": [      "b"    ]  },
-
-  "r2": 3
-}
-```
+result=3
 
 ## Multiple Curry Partial
 ```
