@@ -17,7 +17,14 @@ the latter entry named “r” which invokes the curried function with a=1 and b
 ```
 { 
 f : function(a) function(b) a + b,      // define the  function
- r : f(1)(2)                            // invoke the function "f" with both arguments
+ r : f(1)(2)                            // invoke the function "f" with both arguments to give value to r
+}
+```
+### Result
+```
+{
+  "f": {    "parameterNames": [  "a"  ]  },
+  "r": 3
 }
 ```
 
@@ -26,6 +33,39 @@ f : function(a) function(b) a + b,      // define the  function
 { 
  add  : function(a) function(b) a + b,  // function definition
  add1 : add(1),                         // invoke partial function named "add"
- r2: add1(2)                            // invoke partial function named "add1"
+ r2: add1(2)                            // invoke partial function named "add1" to give value to r2
+}
+```
+### Result
+```
+{
+  "add":  {    "parameterNames": [      "a"    ]  },
+  "add1": {    "parameterNames": [      "b"    ]  },
+
+  "r2": 3
+}
+```
+
+## Multiple Curry Partial
+```
+{ add : function(a) function(b) a + b, 
+ add1 : add(1),  // partial functions
+ add9 : add(9),  // partial functions
+ add100: add(100),
+ r2: add1(2),
+ r9: add9(r2),
+ r10: add100(r9)
+}
+```
+### Result
+```
+{
+  "add":    {    "parameterNames": [      "a"    ]  },
+  "add1":   {    "parameterNames": [      "b"    ]  },
+  "add9":   {    "parameterNames": [      "b"    ]  },
+  "add100": {    "parameterNames": [      "b"    ]  },
+  "r2": 3,
+  "r9": 12,
+  "r10": 112
 }
 ```
