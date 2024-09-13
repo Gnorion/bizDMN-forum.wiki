@@ -1,1 +1,0 @@
-How to Define Functions in the FEEL Playground
