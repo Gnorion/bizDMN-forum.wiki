@@ -2,6 +2,7 @@ Welcome to the DMN-forum wiki!
 This is intended as a place to share modeling techniques related to DMN
 
 * [How to Create Curried Functions Using DMN Expressions](https://github.com/Gnorion/DMN-forum/wiki/How-to-Create-Curried-Functions-Using-DMN-Expressions)
+* [[How to Create Recursive Functions Using DMN Expressions]]
 * [How to Create self Contained Decisions](https://github.com/Gnorion/DMN-forum/wiki/How-to-Create-self-Contained-Decisions)
 * [How to Create Test Cases Using FEEL Expressions](https://github.com/Gnorion/DMN-forum/wiki/How-to-Create-Test-Cases-Using-FEEL-Expressions)
 * [How to Create User Defined Functions Using DMN Expressions](https://github.com/Gnorion/DMN-forum/wiki/How-to-Create-User-Defined-Functions-Using-DMN-Expressions)
