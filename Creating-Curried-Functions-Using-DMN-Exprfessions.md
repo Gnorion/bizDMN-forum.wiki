@@ -1,8 +1,9 @@
 DMN and more importantly the FEEL language allow to define and invoke [curried](https://en.wikipedia.org/wiki/Currying#Contrast_with_partial_function_application) functions.
 
 This allows us to write in FEEL something like:
+```
 { f : function(a) function(b) a + b, r : f(1)(2) }
-
+```
 where:
 
 we defined a feel:context with 2 entries
