@@ -3,7 +3,7 @@ DMN and more importantly the FEEL language allow to define and invoke [curried](
 This allows us to write in FEEL something like:
 ```
 { add : function(a) function(b) a + b,    // define a function named "add" comprising two parts
-  result : f(1)(2)                        // invoke the function with a=1,b=2 to produce 3
+  result : add(1)(2)                      // invoke the function "add" with a=1,b=2 to produce 3
 }
 ```
 where:
@@ -22,15 +22,15 @@ where:
 ## Curry
 ```
 { 
-f : function(a) function(b) a + b,      // define the  function
- r : f(1)(2)                            // invoke the function "f" with both arguments to give value to r
+ add    : function(a) function(b) a + b,       // define a function named "add"
+ result : add(1)(2)                            // invoke the function "add" with both arguments to give value to result
 }
 ```
 ### Result
 ```
 {
-  "f": {    "parameterNames": [  "a"  ]  },
-  "r": 3
+  "add": {    "parameterNames": [  "a"  ]  },
+  "result": 3
 }
 ```
 
@@ -54,7 +54,7 @@ f : function(a) function(b) a + b,      // define the  function
 
 ## Multiple Curry Partial
 ```
-{ add : function(a) function(b) a + b, // define the curried function named "add"
+{add : function(a) function(b) a + b,  // define the curried function named "add"
  add1 : add(1),                        // define partial function named "add1" as add(1)
  add9 : add(9),                        // define partial function named "add9" as add(9)
  add100: add(100),                     // define partial function named "add100" as add(100)
