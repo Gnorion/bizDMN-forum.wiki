@@ -37,7 +37,7 @@ f : function(a) function(b) a + b,      // define the  function
 ```
 { 
  add  : function(a) function(b) a + b,  // function definition
- add1 : add(1),                         // invoke partial function named "add"
+ add1 : add(1),                         // invoke partial function "add" with arg 1 and name it add1 (its now a function you can invoke)
  r2: add1(2)                            // invoke partial function named "add1" to give value to r2
 }
 ```
@@ -53,13 +53,13 @@ f : function(a) function(b) a + b,      // define the  function
 
 ## Multiple Curry Partial
 ```
-{ add : function(a) function(b) a + b, 
- add1 : add(1),  // partial functions
- add9 : add(9),  // partial functions
- add100: add(100),
- r2: add1(2),
- r9: add9(r2),
- r10: add100(r9)
+{ add : function(a) function(b) a + b, // define the curried function named "add"
+ add1 : add(1),                        // define partial function named "add1" as add(1)
+ add9 : add(9),                        // define partial function named "add9" as add(9)
+ add100: add(100),                     // define partial function named "add100" as add(100)
+ r2: add1(2),                          // invoke "add1" with arg 2
+ r9: add9(r2),                         // invoke "add9" with arg r2 (which will have value 3 and set r9=12)
+ r10: add100(r9)                       // invoke "add100" with arg r9 (which will set r10 to 112)
 }
 ```
 ### Result
