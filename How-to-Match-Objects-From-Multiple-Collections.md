@@ -54,6 +54,8 @@ The full output would look like this. Since there are 3 orders, 2 drivers and 2 
 
 ![image](https://github.com/user-attachments/assets/d1a66f5c-3799-467d-a72b-f6ca23324502)
 
+[[How to filter the results of an expression to show only a subset]]
+
 # The Input Data
 ```
 {
