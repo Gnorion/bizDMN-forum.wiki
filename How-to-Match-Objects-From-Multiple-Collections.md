@@ -36,7 +36,7 @@ The task is to match orders, drivers and trucks using a few simple rules:
 
 ## Expression for matching 
 
-![image](https://github.com/user-attachments/assets/50463816-2af0-4f9e-abdb-845fc670234a)
+![image](https://github.com/user-attachments/assets/69d01904-d6e6-4bd5-a212-6f40ec4bb733)
 
 ## Expressions for data
 
@@ -77,12 +77,20 @@ The full output would look like this. Since there are 3 orders, 2 drivers and 2 
 ```
 for d in drivers [approved=true and status="available"], 
     t in trucks  [licensed=true and status="available"],
-    o in orders  [scheduled=false]
+    o in orders  [scheduled=false]                         
 return   
   if d.type=t.type and o.type=d.type
   then 
-    {order:o,driver:d,truck:t,comment:"matched driver [" + d.name + "] to truck [" + t.name +"] to order ["+ o.name + "] where order type=" + o.type}
+    {order:o,
+     driver:d,
+     truck:t,
+     comment:"matched driver [" + d.name + "]" +
+                  " to truck [" + t.name + "]" +
+                  " to order [" + o.name + "]" +
+                  " where order type=" + o.type}
   else 
-     {comment:"no match: " + o.name + ", " + d.name + ", " + t.name + " where order type = " + o.type}
+     {comment:"no match: " + o.name + ", " + d.name + ", " + t.name + 
+              " where order type = " + o.type}
+ 
 
 ```
