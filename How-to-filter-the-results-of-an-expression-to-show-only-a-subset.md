@@ -21,10 +21,9 @@ The first invokes the "assign" function and sets variable "assignments to the li
 
 The final line filters the list to return only those where assigned=true
 
-![image](https://github.com/user-attachments/assets/6325cd34-7ab4-4bb0-968f-597e2f4dad6a)
+![image](https://github.com/user-attachments/assets/7b4f28ac-079b-44f8-8689-f3e3a217c1f2)
 
-
-#The Expression
+# The Expression
 ```
 {assign: function(orders,driver,trucks)
 for d in drivers [approved=true and status="available"], 
