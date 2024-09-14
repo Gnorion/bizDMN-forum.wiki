@@ -72,3 +72,15 @@ The full output would look like this. Since there are 3 orders, 2 drivers and 2 
 	]
 }
 ```
+
+# The Expressions
+
+for d in drivers [approved=true and status="available"], 
+    t in trucks  [licensed=true and status="available"],
+    o in orders  [scheduled=false]
+return   
+  if d.type=t.type and o.type=d.type
+  then 
+    {order:o,driver:d,truck:t,comment:"matched driver [" + d.name + "] to truck [" + t.name +"] to order ["+ o.name + "] where order type=" + o.type}
+  else 
+     {comment:"no match: " + o.name + ", " + d.name + ", " + t.name + " where order type = " + o.type}
