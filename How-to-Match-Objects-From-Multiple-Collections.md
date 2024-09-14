@@ -54,3 +54,21 @@ The full output would look like this. Since there are 3 orders, 2 drivers and 2 
 
 ![image](https://github.com/user-attachments/assets/d1a66f5c-3799-467d-a72b-f6ca23324502)
 
+# The Input Data
+```
+{
+"drivers":[
+	{"name":"tom","status":"available", "approved":true,"type":"cisterno"},
+    {"name":"dick","status":"available", "approved":true,"type":"flatbed"}
+          ],
+"trucks":[
+	{"name":"truck 1", "status":"available", "licensed":true,"type":"cisterno"},
+	{"name":"truck 2", "status":"available", "licensed":true,"type":"flatbed"}
+	],
+"orders":[
+	{"name": "order 1","scheduled":false,"type":"cisterno"},
+	{"name": "order 2","scheduled":false,"type":"flatbed"},
+	{"name": "order 3","scheduled":false,"type":"cisterno"}
+	]
+}
+```
