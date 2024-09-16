@@ -1,4 +1,4 @@
-DMN and more importantly the FEEL language allow to define and invoke [curried](https://en.wikipedia.org/wiki/Currying#Contrast_with_partial_function_application) functions.
+DMN and more importantly the FEEL language allow you to define and invoke [curried functions](https://en.wikipedia.org/wiki/Currying#Contrast_with_partial_function_application)
 
 This allows us to write in FEEL something like:
 ```
