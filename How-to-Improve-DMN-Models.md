@@ -28,7 +28,7 @@ Where the property names ARE in quotes
 ## Self Test
 ![image](https://github.com/user-attachments/assets/7efeeaef-9aef-462e-87bb-81e1a67d2101)
 
-YOu can add a simple self-test decision table like this:
+You can add a simple self-test decision table like this:
 
 ![image](https://github.com/user-attachments/assets/129bfa99-3aca-4a5d-b463-108f08630a4d)
 
