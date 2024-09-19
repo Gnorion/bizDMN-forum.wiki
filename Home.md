@@ -18,3 +18,5 @@ This is intended as a place to share modeling techniques related to DMN
 * [How to use the FEEL Playground](https://github.com/Gnorion/DMN-forum/wiki/How-to-use-the-FEEL-Playground)
 
 Also see [Decision Modeling Community Challenge Problems as DMN Models](https://github.com/Gnorion/DMN-Challenges/wiki)
+
+And [Discussions](https://github.com/Gnorion/DMN-forum/discussions)
