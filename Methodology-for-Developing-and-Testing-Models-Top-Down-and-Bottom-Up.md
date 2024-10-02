@@ -38,7 +38,7 @@ For example if we just wanted to test the top level table without having to worr
 
 Note that because we do not have the lower tables connected they cannot pass in the value of vipAccess - so we need a temporary input variable until we are ready to connect it.
 
-Once we have tested this single table for all possible inputs (there are only four) we can remove the temporary input "vipAccess" and connect the lower table which will now use its rules to figure out vipAccess
+Once we have tested this single table for all possible inputs (there are only eight - vipAccess true or false and status bronze, silver, gold or other) we can remove the temporary input "vipAccess" and connect the lower table which will now use its rules to figure out vipAccess
 
 Now we can add the vip access table into the mix
 
@@ -66,3 +66,11 @@ And, when that is working, then you can add in the top level table like this and
 ![image](https://github.com/user-attachments/assets/3c64cf6c-c8ac-44e5-a898-bd3b3d072459)
 
 When you use the validation engine for test data generation only the input variables in the ovals are used (for the table or set of tables you select)
+
+For just the top level table with vipAccess and clubMembership as inputs you will get these test cases generated automatically
+
+![image](https://github.com/user-attachments/assets/611b19f7-be31-4752-add0-091b5fd3ebd5)
+
+If you choose to generate test case for the entire model and every input then you will get 192 test cases.
+
+Testing table by table is more efficient 8 + 16 + 12 = 36 test cases
