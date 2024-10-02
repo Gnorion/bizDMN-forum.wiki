@@ -61,3 +61,7 @@ You can either leave the season table in place (but restrict its input) or disco
 
 ![image](https://github.com/user-attachments/assets/8b64fc01-02c5-444d-be9a-87b9682fb6d6) or ![image](https://github.com/user-attachments/assets/47aac4f2-0ccb-463f-85cc-f616e14d117a)
 
+And, one that is working, then you can add in the tope level table like this and test the entire decision or use temporary inputs at any level to deduce the number of combinations of test values that you need to consider.
+
+![image](https://github.com/user-attachments/assets/3c64cf6c-c8ac-44e5-a898-bd3b3d072459)
+
