@@ -59,6 +59,5 @@ Now you can move up to the vip access table which brings two more variables into
 
 You can either leave the season table in place (but restrict its input) or disconnect it and instead use a temporary input for season which you can then set explicitly in your test data.
 
-![image](https://github.com/user-attachments/assets/036e9dee-1c01-4432-8a5c-93a3143b0492) or
-![image](https://github.com/user-attachments/assets/47aac4f2-0ccb-463f-85cc-f616e14d117a)
+![image](https://github.com/user-attachments/assets/8b64fc01-02c5-444d-be9a-87b9682fb6d6) or ![image](https://github.com/user-attachments/assets/47aac4f2-0ccb-463f-85cc-f616e14d117a)
 
