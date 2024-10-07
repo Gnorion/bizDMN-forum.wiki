@@ -1,5 +1,7 @@
 Currying is a functional programming technique that breaks down a function that takes multiple arguments into a series of functions that each take one argument. The result is a chain of functions where each function returns another function until the final result is achieved.
 
+Currying can be used to isolate slow or expensive processes. For example, if you need to filter and order a large table of data, you can use currying to filter the data once, rather than every time you need to sort the list.
+
 DMN and more importantly the FEEL language allow you to define and invoke [curried functions](https://en.wikipedia.org/wiki/Currying#Contrast_with_partial_function_application)
 
 This allows us to write in FEEL something like:
